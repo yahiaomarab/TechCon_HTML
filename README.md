@@ -6,8 +6,10 @@ A TechCon conference website built with HTML and CSS as part of ALX training.
 
 ## Features
 
-- Conference site pages in `techcon_website/`
-- Semantic HTML structure and CSS styling
+- Five conference pages in `techcon_website/`: home, about, schedule, register, contact
+- Semantic HTML with one shared stylesheet (`styles.css`) — consistent header/nav/footer, responsive schedule table, speaker cards
+- Register/contact forms validate in-page (including password confirmation); they are demo forms with no backend, and say so on submit
+- No broken media: missing stock images/video and the placeholder Maps embed were replaced with styled content and a plain Google Maps link
 
 ## Tech Stack
 
@@ -17,8 +19,11 @@ A TechCon conference website built with HTML and CSS as part of ALX training.
 
 ```bash
 cd techcon_website
-npx serve .
+python3 -m http.server 8000
+# then open http://localhost:8000
 ```
+
+Opening `techcon_website/index.html` directly in a browser also works.
 
 ## Status
 
@@ -26,4 +31,4 @@ ALX training project (2024).
 
 ---
 
-**Author:** [Yahia Omar](https://github.com/yahiaomarab) — Flutter & Applied AI Engineer · [LinkedIn](https://www.linkedin.com/in/yahia-omar-169830284/)
+**Author:** [Yahia Omar](https://github.com/yahiaomarab) — Flutter & Applied AI Engineer · [LinkedIn](https://www.linkedin.com/in/yahia-omar-019b70238/)

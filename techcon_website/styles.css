@@ -1,0 +1,72 @@
+/* TechCon 2024 — shared stylesheet (ALX HTML training project) */
+* { margin: 0; padding: 0; box-sizing: border-box; }
+:root { --ink:#1e293b; --muted:#64748b; --dark:#0f172a; --accent:#2563eb; }
+html { scroll-behavior: smooth; }
+body {
+  font-family: system-ui, -apple-system, "Segoe UI", Arial, sans-serif;
+  line-height: 1.65; color: var(--ink); background: #f1f5f9;
+  min-height: 100vh; display: flex; flex-direction: column;
+}
+header {
+  background: linear-gradient(135deg, #0f172a, #1e3a8a); color: #fff;
+  padding: 36px 20px 28px; text-align: center;
+}
+header h1 { font-size: 2rem; }
+header nav { margin: 28px -20px -28px; }
+nav { background: var(--dark); display: flex; justify-content: center; flex-wrap: wrap; }
+nav a { color: #e2e8f0; text-decoration: none; padding: 13px 20px; transition: background .2s ease, color .2s ease; }
+nav a:hover { background: #1e293b; color: #fff; }
+main { width: 100%; max-width: 880px; margin: 0 auto; padding: 36px 20px 48px; flex: 1; }
+section, article { margin-bottom: 28px; }
+h2 { font-size: 1.55rem; margin-bottom: 12px; }
+h3 { margin: 18px 0 8px; }
+p { margin-bottom: 12px; }
+a { color: var(--accent); }
+a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visible, select:focus-visible {
+  outline: 3px solid #93c5fd; outline-offset: 2px;
+}
+.hero {
+  background: #fff; border-radius: 14px; padding: 36px 32px;
+  box-shadow: 0 8px 28px rgba(15,23,42,.10); text-align: center;
+}
+.hero .cta {
+  display: inline-block; margin-top: 14px; background: var(--accent); color: #fff;
+  text-decoration: none; padding: 12px 28px; border-radius: 8px; font-weight: 600;
+  transition: background .2s ease;
+}
+.hero .cta:hover { background: #1d4ed8; }
+.card { background: #fff; border-radius: 12px; padding: 24px 28px; box-shadow: 0 4px 16px rgba(15,23,42,.08); margin-bottom: 24px; }
+.speakers { list-style: none; }
+.speakers li { display: flex; align-items: center; gap: 16px; padding: 12px 0; border-bottom: 1px solid #e2e8f0; }
+.speakers li:last-child { border-bottom: none; }
+.avatar {
+  flex-shrink: 0; width: 52px; height: 52px; border-radius: 50%;
+  background: linear-gradient(135deg, #2563eb, #7c3aed); color: #fff;
+  display: flex; align-items: center; justify-content: center; font-weight: 700;
+}
+.table-wrap { overflow-x: auto; background: #fff; border-radius: 12px; box-shadow: 0 4px 16px rgba(15,23,42,.08); }
+table { width: 100%; border-collapse: collapse; min-width: 560px; }
+th, td { padding: 12px 16px; text-align: left; border-bottom: 1px solid #e2e8f0; }
+th { background: #eff6ff; }
+tbody tr:hover { background: #f8fafc; }
+form { display: flex; flex-direction: column; }
+label { margin: 12px 0 4px; font-weight: 600; }
+input[type="text"], input[type="email"], input[type="password"], textarea, select {
+  padding: 11px 12px; border: 1px solid #cbd5e1; border-radius: 8px; font: inherit; background: #fff;
+}
+textarea { min-height: 130px; resize: vertical; }
+input[type="checkbox"] { margin-right: 8px; }
+button[type="submit"] {
+  margin-top: 20px; padding: 12px; background: var(--accent); color: #fff; border: none;
+  border-radius: 8px; font: inherit; font-weight: 600; cursor: pointer; transition: background .2s ease;
+}
+button[type="submit"]:hover { background: #1d4ed8; }
+.form-feedback { display: none; margin-top: 16px; padding: 12px 16px; border-radius: 8px; }
+.form-feedback.success { display: block; background: #dcfce7; color: #166534; }
+.form-feedback.error { display: block; background: #fee2e2; color: #991b1b; }
+.social-link { display: inline-block; margin-right: 14px; }
+footer { background: var(--dark); color: #cbd5e1; text-align: center; padding: 20px; }
+@media (max-width: 560px) {
+  header { padding: 28px 16px 22px; } header h1 { font-size: 1.6rem; }
+  nav a { padding: 11px 13px; } .hero { padding: 26px 20px; }
+}
